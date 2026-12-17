@@ -15,7 +15,7 @@ that gap with a 5-line receipt, shown before sending, never after:
 5. Needs you: approve this exact text; confirm the delivery date.
 ```
 
-Part of the EveryMind family: <!-- hub placeholder --> <!-- store placeholder -->
+Part of the EveryMind family by Dagdog Tools. Paid companions: Skill Vault — https://dagdog2.gumroad.com/l/skill-vault · Trust Badge — https://dagdog2.gumroad.com/l/trust-badge (also on Payhip: https://payhip.com/b/yqjQl · https://payhip.com/b/irj3l)
 
 > العربية في الأسفل — قسم عربي كامل بعد القسم الإنجليزي.
 
