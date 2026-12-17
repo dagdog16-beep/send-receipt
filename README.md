@@ -97,6 +97,8 @@ MIT. Free and open source, like the rest of EveryMind.
 الذاكرة، وما الذي ما زال يحتاج عينيك. هذه المهارة المجانية تسد
 الفجوة بإيصال من خمسة أسطر، يُعرض قبل الإرسال، لا بعده أبدا:
 
+من عائلة EveryMind لدى Dagdog Tools. الرفيقان المدفوعان: Skill Vault — https://dagdog2.gumroad.com/l/skill-vault · Trust Badge — https://dagdog2.gumroad.com/l/trust-badge (وعلى Payhip أيضًا: https://payhip.com/b/yqjQl · https://payhip.com/b/irj3l)
+
 ```text
 1. القرار: إرسال رسالة عرض السعر إلى الزبون كما هي مكتوبة.
 2. الدليل: السعر من ملف prices.md، قُرئ في هذه الجلسة.
